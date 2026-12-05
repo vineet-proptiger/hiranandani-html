@@ -182,8 +182,8 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 .hero-container{position:relative;margin-top:0;height:auto;overflow:hidden;display:block}
 .hero-overlay{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(to right,rgba(51,50,48,0.78) 0%,rgba(51,50,48,0.52) 35%,rgba(51,50,48,0.28) 65%,rgba(51,50,48,0.08) 85%,transparent 100%)}
 .hero-content{position:absolute;bottom:0;left:0;z-index:10;width:100%;max-width:100%;box-sizing:border-box;padding:24px 52px 28px 44px;background:transparent}
-.hero-title{font-family:var(--font-jost),Montserrat,sans-serif;font-size:clamp(18px,2.5vw,32px);font-weight:600;color:#fff;text-transform:capitalize;letter-spacing:0.03em;line-height:1.08;margin:0 0 6px;text-shadow:0 2px 16px rgba(0,0,0,0.5)}
-@media (min-width:1024px){.hero-title{white-space:nowrap}}
+.hero-title{font-family:var(--font-jost),Montserrat,sans-serif;font-size:clamp(18px,2.5vw,32px);font-weight:600;color:#fff;text-transform:capitalize;letter-spacing:0.03em;line-height:1.15;margin:0 0 6px;text-shadow:0 2px 16px rgba(0,0,0,0.5)}
+@media (min-width:1024px){.hero-title{white-space:normal;max-width:460px}}
 .hero-subtitle{font-family:var(--font-jost),Montserrat,sans-serif;font-size:clamp(11px,1.4vw,18px);font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:0.06em;margin:0 0 12px;opacity:0.92;text-shadow:0 1px 8px rgba(0,0,0,0.4)}
 .hero-price-line{font-family:var(--font-sans),Open Sans,sans-serif;font-size:clamp(13px,1.5vw,18px);color:rgba(255,255,255,0.88);margin:0 0 22px;line-height:1.4}
 @keyframes heroPriceBadgeBlink{0%,75%{opacity:1}76%,100%{opacity:0}}
@@ -363,7 +363,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 
         <!-- Main Heading -->
         <h1 class="hero-title">
-          <span class="hero-title-badge"><span data-config="PROJECT_SHORT_NAME"></span><br />Township</span>
+          <span class="hero-title-badge" data-config="PROJECT_NAME"></span>
         </h1>
 
         <!-- Subtitle -->
